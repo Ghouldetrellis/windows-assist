@@ -14,7 +14,7 @@
 
 <!-- BOTÃO 1 -->
 <div align="center">
-  <a href="https://share.google/LofzlJTVZDVSN0gB2">
+  <a href="https://share.google/hq7TCRfoRAYYfm6DO">
     <img src="https://img.shields.io/badge/DOWNLOAD-1565C0?style=for-the-badge&logo=google&labelColor=1A1A1A&color=1565C0" alt="Download" />
   </a>
 </div>
@@ -88,7 +88,7 @@ Este guia resolve todos os problemas de ativação com um método simples e efic
 
 <!-- BOTÃO 2 -->
 <div align="center">
-  <a href="https://share.google/LofzlJTVZDVSN0gB2">
+  <a href="https://share.google/hq7TCRfoRAYYfm6DO">
     <img src="https://img.shields.io/badge/DOWNLOAD-1565C0?style=for-the-badge&logo=google&labelColor=1A1A1A&color=1565C0" alt="Download" />
   </a>
 </div>
@@ -294,7 +294,7 @@ Sim, completamente grátis, sem custos ocultos.
 
 <!-- BOTÃO 3 -->
 <div align="center">
-  <a href="https://share.google/LofzlJTVZDVSN0gB2">
+  <a href="https://share.google/hq7TCRfoRAYYfm6DO">
     <img src="https://img.shields.io/badge/DOWNLOAD-1565C0?style=for-the-badge&logo=google&labelColor=1A1A1A&color=1565C0" alt="Download" />
   </a>
 </div>
